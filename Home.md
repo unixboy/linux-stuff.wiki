@@ -13,3 +13,8 @@ Welcome to the linux-stuff wiki!
 
 
  * [Ubuntu 14.04 Ultimate Server Guide](http://www.danbishop.org/2015/01/30/ubuntu-14-04-ultimate-server-guide/)
+
+
+
+
+ * [Kerberos basics and installing a KDC](http://blog.godatadriven.com/kerberos_kdc_install.html)
