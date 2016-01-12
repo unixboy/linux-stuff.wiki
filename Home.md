@@ -23,3 +23,7 @@ Welcome to the linux-stuff wiki!
 
 
  * [Setting Up a Kerberos server](http://blog.manula.org/2012/04/setting-up-kerberos-server-with-debian.html)
+
+
+
+ * [Basic OpenLDAP Installation & Configuration](http://acidx.net/wordpress/2014/04/basic-openldap-installation-configuration/)
