@@ -18,3 +18,8 @@ Welcome to the linux-stuff wiki!
 
 
  * [Kerberos basics and installing a KDC](http://blog.godatadriven.com/kerberos_kdc_install.html)
+
+
+
+
+ * [Setting Up a Kerberos server](http://blog.manula.org/2012/04/setting-up-kerberos-server-with-debian.html)
