@@ -9,3 +9,7 @@ Welcome to the linux-stuff wiki!
 
 
  * [Integrating LDAP and Kerberos](http://www.linux-mag.com/id/4738/)
+
+
+
+ * [Ubuntu 14.04 Ultimate Server Guide](http://www.danbishop.org/2015/01/30/ubuntu-14-04-ultimate-server-guide/)
