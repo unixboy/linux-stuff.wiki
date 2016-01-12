@@ -29,4 +29,4 @@ Welcome to the linux-stuff wiki!
  * [Basic OpenLDAP Installation & Configuration](http://acidx.net/wordpress/2014/04/basic-openldap-installation-configuration/)
 
 
- * [2.6 Git Basics - Tagging]https://git-scm.com/book/en/v2/Git-Basics-Tagging)
+ * [2.6 Git Basics - Tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
