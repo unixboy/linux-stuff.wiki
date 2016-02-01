@@ -2,10 +2,11 @@ http://h10032.www1.hp.com/ctg/Manual/c04565833
 
 
 Error message displayed on the screen in the terminal
-HP DEV/1/FAN_DIRECTION_NOT_PREFERRED: Fan 1 airflow direction is not preferred on slot 1, please check it.
+
+ HP DEV/1/FAN_DIRECTION_NOT_PREFERRED: Fan 1 airflow direction is not preferred on slot 1, please check it.
 
 
-This is what you need to check and possible change 
+ This is what you need to check and possible change 
 
 <HP>dis environment
  Slot 1 
