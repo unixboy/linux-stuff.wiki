@@ -14,7 +14,7 @@ Welcome to the linux-stuff wiki!
 
  * [Ubuntu 14.04 Ultimate Server Guide](http://www.danbishop.org/2015/01/30/ubuntu-14-04-ultimate-server-guide/)
 
-
+* [HP Setup and Install genral](http://h20565.www2.hpe.com/portal/site/hpsc/template.PAGE/public/psi/manualsResults/?sp4ts.oid=7268889&spf_p.tpst=psiContentResults&spf_p.prp_psiContentResults=wsrp-navigationalState%3Daction%253Dmanualslist%257Ccontentid%253DSetup-and-install-general%257Clang%253Den&javax.portlet.begCacheTok=com.vignette.cachetoken&javax.portlet.endCacheTok=com.vignette.cachetoken)
 
 
  * [Kerberos basics and installing a KDC](http://blog.godatadriven.com/kerberos_kdc_install.html)
