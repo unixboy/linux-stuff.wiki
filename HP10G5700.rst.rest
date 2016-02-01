@@ -1,0 +1,49 @@
+http://h10032.www1.hp.com/ctg/Manual/c04565833
+
+
+Error message displayed on the screen in the terminal
+HP DEV/1/FAN_DIRECTION_NOT_PREFERRED: Fan 1 airflow direction is not preferred on slot 1, please check it.
+
+
+This is what you need to check and possible change 
+
+<HP>dis environment
+ Slot 1 
+System temperature information (degree centigrade):
+-------------------------------------------------------------------------------
+Sensor    Temperature  LowerLimit  WarningLimit  AlarmLimit ShutdownLimit
+hotspot 1      37           0            78          87           NA
+hotspot 2      33           0            78          87           NA
+hotspot 3      30           0            58          63           NA
+
+Incoreect settings 
+[HP]dis fan
+ Slot 1
+      FAN    1
+      State    : FanDirectionFault
+      Wind Direction    :Port-to-Power
+      Prefer Wind Direction    :Power-to-Port
+      FAN    2
+      State    : FanDirectionFault
+      Wind Direction    :Port-to-Power
+      Prefer Wind Direction    :Power-to-Port
+ 
+Correct settings 
+<HP>dis fan
+ Slot 1 
+      FAN    1 
+      State    : Normal 
+      Wind Direction    :Port-to-Power
+      Prefer Wind Direction    :Port-to-Power
+      FAN    2 
+      State    : Normal 
+      Wind Direction    :Port-to-Power
+      Prefer Wind Direction    :Port-to-Power
+ 
+to change it you need to run these commands
+
+::
+ 
+ fan prefer-direction slot 1 port-to-power
+ fan prefer-direction slot 2 port-to-power
+
