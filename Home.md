@@ -30,3 +30,6 @@ Welcome to the linux-stuff wiki!
 
 
  * [2.6 Git Basics - Tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
+
+
+* [HP 5700 Noisy fan](https://github.com/unixboy/linux-stuff/wiki/HP10G5700.rst)
