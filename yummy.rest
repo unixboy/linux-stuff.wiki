@@ -41,7 +41,13 @@ Or try out the following command (HT to gt):
 
 A Note About RHEL version 4
 If you are using RHEL/CentOS v4.x or older, enter:
-# for s in $LIST; do up2date -i $s; done
+
+::
+
+ for s in $LIST; do up2date -i $s; done
 
 Alternatively, you can use the following up2date command:
-# up2date -i $(cat /backup/installed-software.log)
+
+::
+
+ up2date -i $(cat /backup/installed-software.log)
