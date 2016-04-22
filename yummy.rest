@@ -1,0 +1,20 @@
+Create a Backup list of all installed software on   Linux
+
+ 
+::
+ 
+ rpm -qa
+
+OR
+
+::
+
+  rpm -qa > /backup/installed-software.log
+
+OR remove software version number (recommended):
+
+::
+
+ rpm -qa --qf "%{NAME}\n" | sort > /backup/installed-software.log
+
+How do I restore installed software from a backup List?
