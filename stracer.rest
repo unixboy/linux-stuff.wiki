@@ -150,7 +150,8 @@ To print the timestamp for each strace output line, use the option -t as shown b
 Strace also has the option to print the execution time for each system calls as shown below.
 
 ::
-$ strace -r ls 
+
+ $ strace -r ls 
 
      0.000000 execve("/bin/ls", ["ls"], [/* 37 vars */]) = 0
      0.000846 brk(0)                    = 0x8418000
@@ -166,10 +167,13 @@ $ strace -r ls
 
 Using option -c, strace provides useful statistical report for the execution trace. The “calls” column in the following output indicated how many times that particular system call was executed.
 
-$ strace -c ls /home
-bala
-% time     seconds  usecs/call     calls    errors syscall
------- ----------- ----------- --------- --------- ----------------
+::
+
+ $ strace -c ls /home
+
+ 
+ % time     seconds  usecs/call     calls    errors syscall
+ ------ ----------- ----------- --------- --------- ----------------
   -nan    0.000000           0         9           read
   -nan    0.000000           0         1           write
   -nan    0.000000           0        11           open
@@ -194,5 +198,5 @@ bala
   -nan    0.000000           0         1           set_tid_address
   -nan    0.000000           0         1           statfs64
   -nan    0.000000           0         1           set_robust_list
------- ----------- ----------- --------- --------- ----------------
-100.00    0.000000                   114        10 total
+ ------ ----------- ----------- --------- --------- ----------------
+ 100.00    0.000000                   114        10 total
