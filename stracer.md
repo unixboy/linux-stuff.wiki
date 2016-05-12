@@ -2,7 +2,10 @@
 
 You can use strace command to trace the execution of any executable. The following example shows the output of strace for the Linux ls command.
 
-$  strace ls
+::
+
+ $  strace ls
+
 execve("/bin/ls", ["ls"], [/* 21 vars */]) = 0
 brk(0)                                  = 0x8c31000
 access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
@@ -17,7 +20,9 @@ fstat64(3, {st_mode=S_IFREG|0644, st_size=65354, ...}) = 0
 
 Be default, strace displays all system calls for the given executable. To display only a specific system call, use the strace -e option as shown below.
 
-$ strace -e open ls
+::
+ $ strace -e open ls
+
 open("/etc/ld.so.cache", O_RDONLY)      = 3
 open("/lib/libselinux.so.1", O_RDONLY)  = 3
 open("/lib/librt.so.1", O_RDONLY)       = 3
@@ -36,8 +41,10 @@ The above output displays only the open system call of the ls command. At the en
 If you want to trace multiple system calls use the “-e trace=” option. The following example displays both open and read system calls.
 
 
+::
  
-$ strace -e trace=open,read ls /home
+ $ strace -e trace=open,read ls /home
+
 open("/etc/ld.so.cache", O_RDONLY)      = 3
 open("/lib/libselinux.so.1", O_RDONLY)  = 3
 read(3, "\177ELF\1\1\1\3\3\1\260G004"..., 512) = 512
@@ -52,15 +59,21 @@ read(3, "", 1024)                       = 0
 open("/usr/lib/locale/locale-archive", O_RDONLY|O_LARGEFILE) = 3
 open("/home", O_RDONLY|O_NONBLOCK|O_LARGEFILE|O_DIRECTORY|O_CLOEXEC) = 3
 bala
+
 3. Save the Trace Execution to a File Using Option -o
 
 The following examples stores the strace output to output.txt file.
 
-$ strace -o output.txt ls
+::
+
+ $ strace -o output.txt ls
+
 Desktop  Documents  Downloads  examples.desktop  libflashplayer.so
 Music  output.txt  Pictures  Public  Templates  Ubuntu_OS  Videos
 
-$ cat output.txt 
+::
+ $ cat output.txt 
+
 execve("/bin/ls", ["ls"], [/* 37 vars */]) = 0
 brk(0)                                  = 0x8637000
 access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
@@ -76,7 +89,11 @@ You could execute strace on a program that is already running using the process 
 
 For example, if you want to do strace on the firefox program that is currently running, identify the PID of the firefox program.
 
-$ ps -C firefox-bin
+::
+
+ $ ps -C firefox-bin
+
+
   PID TTY          TIME CMD
  1725 ?        00:40:50 firefox-bin
 Use strace -p option as shown below to display the strace for a given process id.
