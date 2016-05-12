@@ -20,6 +20,7 @@ You can use strace command to trace the execution of any executable. The followi
 Be default, strace displays all system calls for the given executable. To display only a specific system call, use the strace -e option as shown below.
 
 ::
+
  $ strace -e open ls
 
  open("/etc/ld.so.cache", O_RDONLY)      = 3
