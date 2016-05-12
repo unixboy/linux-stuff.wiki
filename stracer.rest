@@ -6,16 +6,15 @@ You can use strace command to trace the execution of any executable. The followi
 
  $  strace ls
 
-execve("/bin/ls", ["ls"], [/* 21 vars */]) = 0
-brk(0)                                  = 0x8c31000
-access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
-mmap2(NULL, 8192, PROT_READ, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xb78c7000
-access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
-open("/etc/ld.so.cache", O_RDONLY)      = 3
-fstat64(3, {st_mode=S_IFREG|0644, st_size=65354, ...}) = 0
-...
-...
-...
+ execve("/bin/ls", ["ls"], [/* 21 vars */]) = 0
+ brk(0)                                  = 0x8c31000
+ access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
+ mmap2(NULL, 8192, PROT_READ, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xb78c7000
+ access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+ open("/etc/ld.so.cache", O_RDONLY)      = 3
+ fstat64(3, {st_mode=S_IFREG|0644, st_size=65354, ...}) = 0
+
+
 2. Trace a Specific System Calls in an Executable Using Option -e
 
 Be default, strace displays all system calls for the given executable. To display only a specific system call, use the strace -e option as shown below.
