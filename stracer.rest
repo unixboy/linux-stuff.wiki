@@ -43,9 +43,9 @@ If you want to trace multiple system calls use the “-e trace=” option. The f
 
 
  
- ::
+::
 
-  $ strace -e trace=open,read ls /home
+ $ strace -e trace=open,read ls /home
 
  open("/etc/ld.so.cache", O_RDONLY)      = 3
  open("/lib/libselinux.so.1", O_RDONLY)  = 3
