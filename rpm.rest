@@ -83,3 +83,13 @@ sudo yum info htop
 ## install it ##
 sudo yum install htop
 And, there you have it, a larger number of packages to install from EPEL repo on a CentOS and Red Hat Enterprise Linux (RHEL) version 7.x.
+
+
+
+
+
+
+yum provides '*/applydeltarpm'
+
+
+
