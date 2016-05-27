@@ -1,7 +1,7 @@
 Welcome to the linux-stuff wiki!
 
 
- 
+ * [Git Tools - Submodules]( https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 
  * [Ubunt  Multiarch](https://wiki.debian.org/Multiarch/HOWTO)
 
