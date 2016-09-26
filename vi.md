@@ -1,0 +1,1 @@
+add more to the beginning of a line :%s/^/more/ 
