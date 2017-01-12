@@ -24,3 +24,14 @@ echo $cn
 Using awk
 
 cn=`echo "$ip" | awk -F '\\.' '{print $NF}'`
+
+
+
+
+
+
+
+
+
+
+http://stackoverflow.com/questions/25118721/isolate-the-last-octet-from-an-ip-address-and-put-it-in-a-variable
