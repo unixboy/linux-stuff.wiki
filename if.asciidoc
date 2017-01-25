@@ -41,7 +41,6 @@ Longer bash script using regex:
      else
          echo "not found"
  fi
-
  exit
 
 
