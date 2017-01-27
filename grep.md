@@ -1,0 +1,1 @@
+azure network nic ip-config list --resource-group server --nic-name   nic1 --json | grep '"privateIPAddress":'  | awk -F'[^0-9]*' '$0=$5'
