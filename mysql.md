@@ -1,6 +1,7 @@
-Try this:
+ 
 
-GRANT ALL PRIVILEGES ON dbTest.* To 'user'@'hostname' IDENTIFIED BY 'password';
+ GRANT ALL PRIVILEGES ON dbTest.* To 'user'@'hostname' IDENTIFIED BY 'password';
+
 If you are running the code/site accessing MySQL on the same machine, hostname would be localhost.
 
 Now, the break down.
@@ -26,7 +27,7 @@ Don't forget to flush privileges when you're working on users and tables!
 	 	
 
 	 	
-This worked for me: CREATE USER 'user1'@'localhost' IDENTIFIED BY 'password'; GRANT ALL PRIVILEGES ON db_database1.* To 'user1'@'localhost' IDENTIFIED BY 'password'; FLUSH PRIVILEGES; 
+   CREATE USER 'user1'@'localhost' IDENTIFIED BY 'password'; GRANT ALL PRIVILEGES ON db_database1.* To      'user1'@'localhost' IDENTIFIED BY 'password'; FLUSH PRIVILEGES; 
 
 
  Is IDENTIFIED BY 'password' clause mandatory, if the user already exists and has a password? – 
