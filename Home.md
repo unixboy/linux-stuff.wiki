@@ -9,7 +9,7 @@ Welcome to the linux-stuff wiki!
 
 * [Mysql Users](http://stackoverflow.com/questions/1720244/create-new-user-in-mysql-and-give-it-full-access-to-one-database)
 
- * [Integrating LDAP and Kerberos](http://www.linux-mag.com/id/4738/)
+* [Integrating LDAP and Kerberos](http://www.linux-mag.com/id/4738/)
 
 
 
